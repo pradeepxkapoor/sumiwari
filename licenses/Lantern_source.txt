@@ -1,0 +1,6 @@
+==> credits.txt <==
+Stone garden lantern
+Grab3D
+https://grab3d.com/models/props/stone-lantern/
+CC0-1.0
+Original GLB with a new studio render.

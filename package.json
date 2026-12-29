@@ -1,0 +1,26 @@
+{
+  "name": "sumiwari",
+  "private": true,
+  "version": "2.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "portable": "node portable.mjs",
+    "preview": "vite preview",
+    "test": "node src/dev/movement-check.mjs && node src/dev/sandbox-check.mjs",
+    "lesson": "node tools/temple-run.mjs"
+  },
+  "dependencies": {
+    "@dimforge/rapier3d-simd-compat": "0.21.0",
+    "playwright-core": "1.66.1",
+    "three": "0.188.0",
+    "vite": "8.4.6"
+  },
+  "devDependencies": {
+    "@gltf-transform/core": "4.5.1",
+    "@gltf-transform/extensions": "4.5.1",
+    "@gltf-transform/functions": "4.5.1",
+    "sharp": "0.35.6"
+  }
+}

@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.glb binary
+*.bin binary
+*.ogg binary
+*.webp binary
+*.ttf binary
+*.woff2 binary
+Play[[:space:]]Sumiwari.html binary

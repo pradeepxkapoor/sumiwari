@@ -1,0 +1,51 @@
+/* Only the optional live lesson imports these rules. */
+#lesson{position:absolute;inset:0;pointer-events:auto;overflow:hidden;font-weight:500;letter-spacing:.002em}
+#lesson [hidden]{display:none!important}
+#ui.in-lesson #hud :is(.equipped,.broken,.field-keys,.notice,.flags,.readout){display:none}
+#ui.in-lesson:has(#rail[hidden]) #hud{display:none}
+#lesson :is(#welcome,#end){
+  position:absolute;left:4.5vw;top:50%;translate:0 -50%;padding:2.5em 2.2em 2em;
+  width:min(30vw,25em);min-width:21.8em;
+  background:linear-gradient(110deg,#fff3dcf8,#ffeecced),var(--sheet) center/cover;
+  box-shadow:0 1em 3em #16080a50,0 0 0 1px #28131656;
+  border-top:.26em solid var(--red);color:#29181a
+}
+#lesson .chapter{font-size:.81em;color:var(--red);font-weight:900;letter-spacing:.18em;text-transform:uppercase;display:flex;align-items:center;gap:1em}
+#lesson .chapter:after{content:'';height:1px;flex:1;background:#6e333256}
+#lesson h1{font:600 4.55em/.87 var(--serif);letter-spacing:-.047em;margin:.35em 0 .3em}
+#lesson #end h1{font-size:3.82em;line-height:1.04}
+#lesson p{font-size:1.025em;line-height:1.55;margin:.8em 0 1.6em;max-width:27em}
+#lesson button{font-weight:900;padding:.72em 1.1em;min-height:2.7em}
+#lesson :is(#watch,#again,#take){color:#fff4db;background:#991e17}
+#lesson :is(#watch,#again,#take):hover{background:#75100c}
+#lesson :is(#watch,#again){width:100%;text-align:left;padding:.84em 1.1em}
+#lesson #watch span{font-size:.9em;float:right;transform:translateY(.25em)}
+#lesson button:focus-visible{outline:3px solid currentColor;outline-offset:-5px}
+#lesson :is(#now,#restart){margin-top:.4em;text-align:left;padding:.65em .2em .46em;border-bottom:1px solid #2814154d;color:#542526;font-size:.95em}
+#lesson :is(#now,#restart):hover{color:#b81e12}
+#rail{position:absolute;inset:3.8vh 3.1vw auto;display:flex;align-items:flex-start;justify-content:space-between;gap:1em;color:#fff2dc;font-size:.96em}
+#action,#bar{background:#1c1115ea;box-shadow:0 .25em 1.6em #2c15142c;display:flex;align-items:center;position:relative}
+#action{padding:.88em 1.42em 1em 1.18em;max-width:min(50vw,34em);gap:1.24em}
+#action .clock{font-size:.82em;font-weight:900;white-space:nowrap;color:#e8c9aa}
+#action b{font:650 1.73em/1.06 var(--serif);letter-spacing:-.02em}
+#clue{color:#f4decb;font-size:.94em;line-height:1.35;margin-top:.2em}
+#elapsed{position:absolute;bottom:0;left:0;width:100%;height:2px;background:#ffb145;transform-origin:left;transform:scaleX(0)}
+#bar button{font-size:.96em;min-height:3em;white-space:nowrap}
+#bar button:hover{color:#ffcf9c}
+#bar kbd{display:inline-block;font:inherit;font-size:.78em;line-height:1.2;padding:.12em .44em;margin-left:.76em;border:1px solid #ffeeccad;border-radius:2px;vertical-align:.1em}
+@media(max-width:1040px),(max-height:590px){
+  #lesson{font-size:clamp(12px,min(1.5vw,2.34vh),14px)}
+  #lesson :is(#welcome,#end){min-width:0;width:min(34vw,24em);padding:1.5em}
+  #lesson h1{font-size:3.54em}#lesson p{font-size:1.02em;margin:1em 0}
+  #lesson :is(#watch,#again){font-size:.98em}
+  #rail{top:2.75vh}#action{padding:.76em 1em;gap:.8em}#action .clock{display:none}
+}
+@media(max-width:710px){
+  #lesson :is(#welcome,#end){width:min(20em,82vw);padding:1.4em}
+  #lesson h1,#lesson #end h1{font-size:2.89em}
+  #rail{font-size:1em;flex-wrap:wrap;align-items:start}
+  #action{max-width:54%;padding:.6em .94em}#action b{font-size:1.44em}
+  #clue{font-size:.93em}#bar kbd{display:none}
+  #bar button{padding:.55em .7em;min-height:2.5em}
+}
+@media(max-height:345px){#lesson p{display:none}}
