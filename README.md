@@ -68,4 +68,14 @@ After both build commands, run **npm test** with Chrome installed and WebGPU ava
 - **src/ui** handles menus, input and the field guide.
 - **public** holds the assets that ship with the game.
 
-See [Credits and licences](CREDITS.md) for attribution. Third-party licences apply only to the listed components. No licence to redistribute the game or its artwork is granted here.
+## Licence
+
+Sumiwari’s original source code is available under the [MIT License](LICENSE).
+You can use it as a starting point for your own game. Keep the copyright
+and permission notice with copies or substantial portions of the code.
+
+The MIT licence covers the original code only. Models, artwork, textures,
+animation data, fonts, music and sound effects have separate terms, including
+when embedded in **Play Sumiwari.html**. Third-party code retains its own
+licences. See [Credits and licences](CREDITS.md) before sharing a build.
+Replace any assets you lack permission to redistribute.

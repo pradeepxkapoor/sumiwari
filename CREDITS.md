@@ -1,5 +1,10 @@
 # Sumiwari
 
+## Source code
+
+The [MIT License](LICENSE) applies to Sumiwari’s original code. The assets
+and third-party components listed below retain their own terms.
+
 ## Credits and licences
 
 - **Pivot in place** by Open Motion Project, ACCAD at The Ohio State University.
